@@ -1,0 +1,4 @@
+# databaze se vytvori sama pri prvnim spusteni
+sql/had.db*
+__pycache__/
+.vs/
