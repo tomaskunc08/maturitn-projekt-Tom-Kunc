@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Had - registrace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navigační lišta -->
+    <nav>
+        <a href="index.php">Úvod</a>
+        <a href="pravidla.html">Pravidla</a>
+        <a href="zebricek.php">Žebříček</a>
+        <a href="o_projektu.html">O projektu</a>
+        <a href="profil.php">Profil</a>
+        <a href="login.html">Přihlášení</a>
+        <a href="registrace.html">Registrace</a>
+    </nav>
+
+    <h1>Registrace</h1>
+    <form action="registrovat.php" method="post">
+        <label for="prezdivka">Username (3 až 15 znaků, písmena bez háčků a čárek, čísla a _)</label>
+        <input type="text" id="prezdivka" name="prezdivka" maxlength="15" required>
+        <label for="heslo">Heslo (5 až 30 znaků)</label>
+        <input type="password" id="heslo" name="heslo" maxlength="30" required>
+        <label for="heslo2">Heslo znovu</label>
+        <input type="password" id="heslo2" name="heslo2" maxlength="30" required>
+        <button type="submit">Zaregistrovat se</button>
+    </form>
+</body>
+</html>
