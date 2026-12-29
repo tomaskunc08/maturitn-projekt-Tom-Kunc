@@ -1,12 +1,13 @@
 
 from hra import hraj
-from menu import vyber_nastaveni
+from menu import uvod, vyber_nastaveni
 from okno import Okno
 
 
 def main():
-    """Celý průběh programu od nastavení po ukončení."""
+    """Celý průběh programu od úvodu po ukončení."""
     okno = Okno()
+    uvod(okno)
     vyber_nastaveni(okno)
 
     while True:
